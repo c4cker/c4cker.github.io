@@ -28,12 +28,15 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.12",
-    "astro": "^7.3.2",
+    "astro": "^7.4.7",
     "tailwindcss": "^4.1.12"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "concurrently": "^10.0.5",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
